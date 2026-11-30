@@ -1,6 +1,6 @@
 <!-- ░▒▓ Moaz007Malik ▓▒░ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f2027,100:00ffc6&height=220&section=header&text=MOAZ%20MUNAWAR&fontSize=60&fontColor=00ffc6&fontAlignY=42&desc=Full%20Stack%20MERN%20%26%20AI%20Developer&descAlignY=64&descSize=18&animation=fadeIn" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f2027,100:00ffc6&height=220&section=header&text=MOAZ%20MUNAWAR&fontSize=60&fontColor=00ffc6&fontAlignY=42&desc=Full%20Stack%20MERN%20%2B%20AI%20Developer&descAlignY=64&descSize=18&animation=fadeIn" alt="header"/>
 </p>
 
 <p align="center">
