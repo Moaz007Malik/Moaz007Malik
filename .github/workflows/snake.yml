@@ -1,3 +1,4 @@
+# Generates the dark contribution snake for the profile README
 name: Generate Contribution Snake
 
 on:
