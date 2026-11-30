@@ -27,29 +27,3 @@ jobs:
           if git commit -m "chore: regenerate 3D contribution graph"; then
             git push
           fi
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
