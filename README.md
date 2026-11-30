@@ -64,6 +64,11 @@ const moaz = {
 ### `$ tail -f activity.log`
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#4](https://github.com/Moaz007Malik/Moaz007Malik/pull/4) in [Moaz007Malik/Moaz007Malik](https://github.com/Moaz007Malik/Moaz007Malik)
+2. 💪 Opened PR [#4](https://github.com/Moaz007Malik/Moaz007Malik/pull/4) in [Moaz007Malik/Moaz007Malik](https://github.com/Moaz007Malik/Moaz007Malik)
+3. 🎉 Merged PR [#1](https://github.com/Moaz007Malik/AI-Resume-Builder/pull/1) in [Moaz007Malik/AI-Resume-Builder](https://github.com/Moaz007Malik/AI-Resume-Builder)
+4. 💪 Opened PR [#1](https://github.com/Moaz007Malik/AI-Resume-Builder/pull/1) in [Moaz007Malik/AI-Resume-Builder](https://github.com/Moaz007Malik/AI-Resume-Builder)
+5. 🎉 Merged PR [#1](https://github.com/Moaz007Malik/Hospital-Management-System/pull/1) in [Moaz007Malik/Hospital-Management-System](https://github.com/Moaz007Malik/Hospital-Management-System)
 <!--END_SECTION:activity-->
 
 ### `$ render --3d contributions`
