@@ -61,6 +61,11 @@ const moaz = {
   <img src="https://streak-stats.demolab.com?user=Moaz007Malik&theme=tokyonight&hide_border=true&background=0D1117&ring=00FFC6&fire=00FFC6&currStreakLabel=00FFC6" />
 </p>
 
+### `$ tail -f activity.log`
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ### `$ render --3d contributions`
 
 <p align="center">
