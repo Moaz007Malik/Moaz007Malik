@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://moazmalik.online"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00ffc6" /></a>
+  <a href="https://moazmalik.com"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00ffc6" /></a>
   <a href="https://www.linkedin.com/in/moaz-munawar/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ffc6" /></a>
   <a href="mailto:moaz007malik@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ffc6" /></a>
   <img src="https://komarev.com/ghpvc/?username=Moaz007Malik&style=for-the-badge&color=0d1117&labelColor=00ffc6&label=VISITORS" />
